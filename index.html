@@ -2,26 +2,54 @@
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090d"><title>برای بابا | روز پدر</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#08090d;color:#f4eee3;font-family:Vazirmatn,sans-serif;overflow:hidden} :root{--gold:#d6b77b;--muted:#aaa294}
-#progress{position:fixed;top:0;right:0;height:2px;background:var(--gold);width:25%;z-index:20;transition:width .7s}
-nav{position:fixed;z-index:15;top:0;right:0;left:0;padding:22px 7vw;display:flex;align-items:center;justify-content:space-between;color:#c7bdad;font-size:12px;letter-spacing:2px}.logo{color:var(--gold);font-size:22px}.counter{font-variant-numeric:tabular-nums}
-main{height:100svh;position:relative}.page{position:absolute;inset:0;min-height:100svh;padding:100px 9vw 85px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;opacity:0;visibility:hidden;transform:translateY(35px) scale(.985);transition:opacity .75s ease,transform .9s cubic-bezier(.2,.8,.2,1),visibility .75s}.page.active{opacity:1;visibility:visible;transform:none}
-.eyebrow{color:var(--gold);font-size:11px;letter-spacing:5px;margin-bottom:25px}.title{font-size:clamp(54px,11vw,120px);line-height:1.2;margin:0;font-weight:800;letter-spacing:-4px}.title span{display:block;color:var(--gold)}.lead{color:var(--muted);font-size:clamp(15px,2vw,19px);line-height:2.3;max-width:650px;margin:26px auto 0}
-.orbit{position:absolute;width:min(72vw,600px);aspect-ratio:1;border:1px solid #d6b77b18;border-radius:50%;animation:spin 36s linear infinite;pointer-events:none}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #d6b77b22;border-radius:50%;inset:9%}.orbit:after{inset:20%}.hero-content{position:relative;z-index:1}.star{color:var(--gold);font-size:28px;margin:26px}
-.action{border:1px solid #d6b77b80;color:#17130d;background:var(--gold);padding:14px 30px;font:600 14px Vazirmatn;border-radius:2px;cursor:pointer;margin-top:35px;transition:.3s}.action:hover{transform:translateY(-4px);box-shadow:0 12px 35px #d6b77b33}.ghost{background:transparent;color:var(--gold)}
-.frame{width:min(76vw,420px);height:min(58vh,470px);border:1px solid #d6b77b80;padding:9px;position:relative;box-shadow:0 25px 90px #0009}.frame:before{content:"";position:absolute;inset:18px;border:1px solid #d6b77b45;pointer-events:none;z-index:2}.portrait{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(140deg,#1b202b,#34302a);color:#d6b77b;font-size:60px}.portrait img{width:100%;height:100%;object-fit:cover;display:block}.hint{font-size:11px;color:#b7ad9d;margin-top:13px}
-.copy{max-width:720px;color:#d4cbbb;font-size:clamp(17px,2.5vw,23px);line-height:2.5}.copy strong{color:var(--gold);font-weight:600}.quote{font-size:clamp(28px,5.5vw,58px);line-height:2.1;max-width:850px}.quote em{font-style:normal;color:var(--gold)}
-.controls{position:fixed;bottom:25px;left:0;right:0;z-index:16;display:flex;align-items:center;justify-content:center;gap:18px}.navbtn{width:44px;height:44px;border:1px solid #d6b77b55;border-radius:50%;background:#11141b;color:var(--gold);font-size:20px;cursor:pointer;transition:.25s}.navbtn:hover{background:var(--gold);color:#111;transform:scale(1.08)}.dots{display:flex;gap:8px}.dot{width:6px;height:6px;border-radius:9px;background:#635d52;transition:.3s}.dot.on{width:25px;background:var(--gold)}
-.ambient{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 45%,#27251e 0,#10121a 43%,#08090d 78%)}.ambient:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,#d6b77b08 50%,transparent 80%);animation:light 9s ease-in-out infinite}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes light{50%{transform:translateX(8%);opacity:.4}}
-@media(max-width:600px){nav{padding:18px 6vw}.page{padding:85px 7vw 90px}.title{letter-spacing:-2px}.frame{width:min(82vw,360px);height:45vh}.controls{bottom:18px}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--ink:#26352f;--deep:#1e2b26;--sage:#82998a;--sage2:#b8c8b8;--cream:#f3efe5;--paper:#faf8f1;--clay:#c58e72;--muted:#69766d}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,sans-serif;overflow:hidden}
+#progress{position:fixed;top:0;right:0;height:3px;background:var(--clay);width:25%;z-index:20;transition:width 1s cubic-bezier(.22,1,.36,1);border-radius:0 0 0 8px}
+.ambient{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 18% 20%,#d9e2d5 0,transparent 42%),radial-gradient(ellipse at 85% 80%,#ead8ca 0,transparent 38%),linear-gradient(135deg,#f6f2e9,#e9eee6 55%,#f5e9df)}
+.ambient:before,.ambient:after{content:"";position:absolute;border:1px solid #82998a28;border-radius:50%;width:62vw;height:62vw;max-width:780px;max-height:780px;left:-16vw;top:12vh;animation:drift 24s ease-in-out infinite alternate}
+.ambient:after{width:48vw;height:48vw;left:auto;right:-12vw;top:35vh;border-color:#c58e722b;animation-duration:31s;animation-direction:alternate-reverse}
+nav{position:fixed;z-index:15;top:0;right:0;left:0;padding:23px 7vw;display:flex;align-items:center;justify-content:space-between;color:#66776b;font-size:12px;letter-spacing:1px}
+.logo{color:var(--clay);font-size:23px}.counter{font-variant-numeric:tabular-nums;color:#829187}
+main{height:100svh;position:relative}.page{position:absolute;inset:0;min-height:100svh;padding:100px 9vw 90px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;opacity:0;visibility:hidden;transform:translateY(24px) scale(.99);transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,1,.3,1),visibility .9s}
+.page.active{opacity:1;visibility:visible;transform:none}
+.eyebrow{color:#9b725e;font-size:11px;letter-spacing:3px;margin-bottom:24px;font-weight:600}
+.title{font-size:clamp(54px,11vw,120px);line-height:1.25;margin:0;font-weight:800;letter-spacing:-3px;color:var(--deep)}
+.title span{display:block;color:#819887}
+.lead{color:var(--muted);font-size:clamp(15px,2vw,19px);line-height:2.3;max-width:650px;margin:25px auto 0}
+.orbit{position:absolute;width:min(72vw,620px);aspect-ratio:1;border:1px solid #82998a35;border-radius:50%;animation:spin 65s linear infinite;pointer-events:none}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #c58e7230;border-radius:50%;inset:10%}
+.orbit:after{inset:22%;border-color:#82998a30}
+.hero-content{position:relative;z-index:1}.star{color:var(--clay);font-size:25px;margin:24px}
+.action{position:relative;overflow:hidden;border:1px solid #718c7b55;color:#fff;background:linear-gradient(135deg,#82998a,#607969);padding:14px 34px;font:600 14px Vazirmatn;border-radius:999px;cursor:pointer;margin-top:32px;letter-spacing:.1px;box-shadow:0 8px 22px #536e5d24;transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s,background .4s}
+.action:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#ffffff45 48%,transparent 70%);transform:translateX(-130%);transition:transform .8s}
+.action:hover{transform:translateY(-3px);box-shadow:0 14px 30px #536e5d35;background:linear-gradient(135deg,#91a797,#6d8877)}
+.action:hover:before{transform:translateX(130%)}.action:active{transform:scale(.97)}
+.ghost{background:#ffffff55;color:#587362;border-color:#82998a75;box-shadow:0 6px 20px #536e5d12}.ghost:hover{color:white}
+.frame{width:min(76vw,420px);height:min(55vh,455px);border:1px solid #82998a80;padding:9px;position:relative;background:#ffffff80;border-radius:190px 190px 24px 24px;box-shadow:0 24px 70px #40574820;overflow:hidden}
+.frame:before{content:"";position:absolute;inset:17px;border:1px solid #f5eee0b8;border-radius:180px 180px 17px 17px;pointer-events:none;z-index:2}
+.portrait{width:100%;height:100%;display:grid;place-items:center;background:#dce4d9;color:var(--sage);font-size:60px;overflow:hidden;border-radius:180px 180px 17px 17px}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.hint{font-size:11px;color:#829187;margin-top:13px}
+.copy{max-width:720px;color:#56665b;font-size:clamp(17px,2.5vw,23px);line-height:2.5}
+.copy strong{color:#a8755e;font-weight:700}
+.quote{font-size:clamp(28px,5.5vw,58px);line-height:2.1;max-width:850px;color:var(--deep)}
+.quote em{font-style:normal;color:#829887}
+.signature{margin-top:20px;color:#a8755e;font-size:14px;letter-spacing:1px;font-weight:600}
+.controls{position:fixed;bottom:25px;left:0;right:0;z-index:16;display:flex;align-items:center;justify-content:center;gap:18px}
+.navbtn{width:48px;height:48px;border:1px solid #82998a55;border-radius:50%;background:#faf8f1c9;backdrop-filter:blur(10px);color:#6d8877;font-size:22px;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .4s,color .4s,box-shadow .4s}
+.navbtn:hover{background:#82998a;color:white;transform:translateY(-3px);box-shadow:0 8px 20px #536e5d25}
+.dots{display:flex;gap:8px;align-items:center}.dot{width:6px;height:6px;border-radius:9px;background:#b8c5b9;transition:all .6s cubic-bezier(.2,.8,.2,1)}.dot.on{width:24px;background:#82998a}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes drift{to{transform:translate(5vw,-3vh) rotate(16deg)}}
+@media(max-width:600px){nav{padding:18px 6vw}.page{padding:85px 7vw 92px}.title{letter-spacing:-2px}.frame{width:min(82vw,360px);height:43vh}.controls{bottom:17px}.action{padding:13px 30px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style></head><body><div class="ambient"></div><div id="progress"></div>
 <nav><span class="logo">✦</span><span>برای بابای من</span><span class="counter" id="counter">01 / 04</span></nav>
 <main>
 <section class="page active"><div class="orbit"></div><div class="hero-content"><div class="eyebrow">یک صفحه، برای یک عمر محبت</div><h1 class="title">بابا<span>جانِ دلم</span></h1><p class="lead">بعضی قهرمان‌ها شنل ندارن؛<br>فقط بودنشون، دنیا رو امن‌تر می‌کنه.</p><div class="star">✦</div><button class="action" onclick="go(1)">شروع کنیم</button></div></section>
 <section class="page"><div class="eyebrow">همیشه به بودنت افتخار می‌کنم</div><div class="frame"><div class="portrait"><img src="baba.jpg" alt="بابا"></div></div><div class="hint">قاب مخصوص قهرمان زندگی من</div><button class="action" onclick="go(2)">صفحه بعد</button></section>
 <section class="page"><div class="eyebrow">حرف‌هایی که شاید کم گفته باشم</div><h2 class="title" style="font-size:clamp(36px,7vw,72px)">بابا، <span>ممنونم.</span></h2><p class="copy">برای تمام زحمت‌هات، برای وقت‌هایی که حواست بهم بوده و برای آرامشی که فقط با بودنت بهم می‌دی، <strong>از ته دلم ممنونم.</strong><br>شاید همیشه به زبون نیارم، اما بودنت یکی از قشنگ‌ترین دلگرمی‌های زندگی منه.</p><button class="action" onclick="go(3)">یه حرف دیگه مونده…</button></section>
-<section class="page"><div class="eyebrow">روزت مبارک، تکیه‌گاه من</div><div class="quote">هرچقدر هم بزرگ بشم،<br>باز هم <em>به داشتنِ تو افتخار می‌کنم</em> بابا.</div><p class="lead">امیدوارم همیشه سلامت باشی و دلت آروم.<br>دوستت دارم، بیشتر از چیزی که بتونم بنویسم.</p><div class="star">✦</div><button class="action ghost" onclick="go(0)">از اول ببین</button></section>
+<section class="page"><div class="eyebrow">روزت مبارک، تکیه‌گاه من</div><div class="quote">هرچقدر هم بزرگ بشم،<br>باز هم <em>به داشتنِ تو افتخار می‌کنم</em> بابا.</div><p class="lead">امیدوارم همیشه سلامت باشی و دلت آروم.<br>دوستت دارم، بیشتر از چیزی که بتونم بنویسم.</p><div class="star">✦</div><div class="signature">با عشق، از طرف امیرعلی</div><button class="action ghost" onclick="go(0)">از اول ببین</button></section>
 </main>
 <div class="controls"><button class="navbtn" aria-label="صفحه بعد" onclick="go(current+1)">‹</button><div class="dots" id="dots"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><button class="navbtn" aria-label="صفحه قبل" onclick="go(current-1)">›</button></div>
 <script>let current=0;const pages=[...document.querySelectorAll('.page')],dots=[...document.querySelectorAll('.dot')];function go(n){current=(n+pages.length)%pages.length;pages.forEach((p,i)=>p.classList.toggle('active',i===current));dots.forEach((d,i)=>d.classList.toggle('on',i===current));document.getElementById('counter').textContent=String(current+1).padStart(2,'0')+' / 04';document.getElementById('progress').style.width=((current+1)/4*100)+'%'}document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(current+1);if(e.key==='ArrowRight')go(current-1)});</script>
