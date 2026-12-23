@@ -102,10 +102,37 @@ nav{padding-top:26px;color:#667b6b}.logo{font-size:25px;animation:twinkle 4s eas
 @keyframes fadeup{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){.scene-orb.one{width:105px;height:105px;left:-20px;top:20%}.scene-orb.two{width:65px;height:65px;right:-12px;bottom:18%}.cube-wrap{width:44px;height:44px;right:6%;top:18%}.face.front{transform:translateZ(22px)}.face.back{transform:rotateY(180deg) translateZ(22px)}.face.right{transform:rotateY(90deg) translateZ(22px)}.face.left{transform:rotateY(-90deg) translateZ(22px)}.face.top{transform:rotateX(90deg) translateZ(22px)}.face.bottom{transform:rotateX(-90deg) translateZ(22px)}.floating-label{left:5%;bottom:18%;font-size:9px;padding:8px 12px}.floating-label b{font-size:14px}}
 @media(prefers-reduced-motion:reduce){#scene3d,.scene-orb,.cube,.floating-label{animation:none!important}}
-</style></head><body><div class="ambient"><span class="glow g1"></span><span class="glow g2"></span><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div><canvas id="particles"></canvas><div id="scene3d" aria-hidden="true"><div class="scene-orb one"></div><div class="scene-orb two"></div><div class="cube-wrap"><div class="cube"><i class="face front"></i><i class="face back"></i><i class="face right"></i><i class="face left"></i><i class="face top"></i><i class="face bottom"></i></div></div><div class="floating-label">MY HERO<b>بابای من ✦</b></div></div><div id="progress"></div>
-<nav><span class="logo">✦</span><span>برای بابای من</span><span class="counter" id="counter">01 / 04</span></nav>
+</style><style id="premium-redesign">
+:root{--ink:#f4e6cc;--deep:#f7e5c7;--sage:#d7a45e;--sage2:#f1cf91;--cream:#100f10;--paper:#191615;--clay:#e4b36d;--muted:#d2c2aa}
+html,body{background:#100f10;color:#f4e6cc}
+body{background:radial-gradient(ellipse at 50% 42%,#30251d 0%,#171412 48%,#0b0b0c 100%);color:#f4e6cc}
+.ambient{z-index:-2;background:radial-gradient(ellipse at 14% 20%,#80552d38 0,transparent 38%),radial-gradient(ellipse at 86% 72%,#9b632e30 0,transparent 42%),radial-gradient(ellipse at 50% 50%,#38291e55 0,transparent 60%),linear-gradient(145deg,#141313,#201914 52%,#0b0b0c)}
+.ambient:before,.ambient:after{border-color:#d4a45a28;box-shadow:0 0 65px #d49b4a0c}
+.glow{opacity:.35;filter:blur(85px)}.g1{background:#b77a36}.g2{background:#e0ae68}
+.spark,.star,.logo{color:#e8b86e;text-shadow:0 0 18px #e4ad5b66}
+nav{color:#d6bd98}.counter{color:#c8aa7e}.eyebrow{color:#e1b36d;letter-spacing:1.5px}
+.title{color:#fff0d8;text-shadow:0 12px 38px #0008}.title span,.quote em{color:#d9a65d}
+.lead,.copy,.hint{color:#d2c1a8}
+.orbit{border-color:#d5a65a30;box-shadow:0 0 90px #d5a65a12}.orbit:before{border-color:#f1cf9140}.orbit:after{border-color:#d5a65a30}
+.action{color:#21170e;background:linear-gradient(135deg,#f2d49c,#b77a35);border:1px solid #f8e0b1;border-radius:999px;padding:15px 40px;box-shadow:0 12px 36px #d39a4a30,inset 0 1px #fff9;font-weight:700}
+.action:hover{background:linear-gradient(135deg,#ffe4b3,#d2954a);box-shadow:0 18px 42px #d39a4a45,inset 0 1px #fff}
+.action:after{border-color:#6f431d55}
+.frame{background:linear-gradient(145deg,#eac17d,#71471f 50%,#f3d9a7);border:1px solid #f4d9a4;padding:8px;border-radius:210px 210px 28px 28px;box-shadow:0 28px 80px #0009,0 0 0 1px #d9a45a55,0 0 55px #d69d4b22;animation:frame-float 8s ease-in-out infinite}
+.frame:before{border-color:#f8e7c4aa}.portrait{background:#251d18;border-radius:200px 200px 20px 20px}
+.hint{color:#d4b98f}.quote{color:#fff0d8;text-shadow:0 12px 38px #0008}.copy strong,.signature{color:#edc17e}
+.floating-label{background:#211a15e8;border:1px solid #d9ac6c88;color:#d7bd94;box-shadow:0 18px 55px #0008, inset 0 1px #fff2}
+.floating-label b{color:#efc681}
+#scene3d .scene-orb.one{border-color:#d8ad6c70;box-shadow:inset 0 0 35px #d8ad6c12,0 0 40px #d8ad6c18}
+#scene3d .scene-orb.two{border-color:#e2b46e80;box-shadow:inset 0 0 22px #d8ad6c20}
+.face{border-color:#e2b46e9c;background:linear-gradient(135deg,#f8dfac20,#a56b3022)}
+#particles{opacity:.6}
+#progress{background:linear-gradient(90deg,#8e5425,#f3d59c);box-shadow:0 0 16px #d59b4f80}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 25px #d6a04b12}50%{box-shadow:0 0 55px #d6a04b30}}
+@media(max-width:600px){.frame{height:43vh;width:min(82vw,365px)}.floating-label{background:#211a15ee}}
+</style></head><body><div class="ambient"><span class="glow g1"></span><span class="glow g2"></span><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div><canvas id="particles"></canvas><div id="scene3d" aria-hidden="true"><div class="scene-orb one"></div><div class="scene-orb two"></div><div class="cube-wrap"><div class="cube"><i class="face front"></i><i class="face back"></i><i class="face right"></i><i class="face left"></i><i class="face top"></i><i class="face bottom"></i></div></div><div class="floating-label">MY HERO<b>بابام ✦</b></div></div><div id="progress"></div>
+<nav><span class="logo">✦</span><span>برای بابام</span><span class="counter" id="counter">01 / 04</span></nav>
 <main>
-<section class="page active"><div class="orbit"></div><div class="hero-content"><div class="eyebrow">یک صفحه، برای یک عمر محبت</div><h1 class="title">بابا<span>جانِ دلم</span></h1><p class="lead">بعضی قهرمان‌ها شنل ندارن؛<br>فقط بودنشون، دنیا رو امن‌تر می‌کنه.</p><div class="star">✦</div><button class="action" onclick="go(1)">شروع کنیم</button></div></section>
+<section class="page active"><div class="orbit"></div><div class="hero-content"><div class="eyebrow">یک صفحه، برای یک عمر محبت</div><h1 class="title">بابا،<span>روزت مبارک ❤️</span></h1><p class="lead">بعضی قهرمان‌ها شنل ندارن؛<br>فقط بودنشون، دنیا رو امن‌تر می‌کنه.</p><div class="star">✦</div><button class="action" onclick="go(1)">شروع کنیم</button></div></section>
 <section class="page"><div class="eyebrow">همیشه به بودنت افتخار می‌کنم</div><div class="frame"><div class="portrait"><img src="baba.jpg" alt="بابا"></div></div><div class="hint">قاب مخصوص قهرمان زندگی من</div><button class="action" onclick="go(2)">صفحه بعد</button></section>
 <section class="page"><div class="eyebrow">حرف‌هایی که شاید کم گفته باشم</div><h2 class="title" style="font-size:clamp(36px,7vw,72px)">بابا، <span>ممنونم.</span></h2><p class="copy">برای تمام زحمت‌هات، برای وقت‌هایی که حواست بهم بوده و برای آرامشی که فقط با بودنت بهم می‌دی، <strong>از ته دلم ممنونم.</strong><br>شاید همیشه به زبون نیارم، اما بودنت یکی از قشنگ‌ترین دلگرمی‌های زندگی منه.</p><button class="action" onclick="go(3)">یه حرف دیگه مونده…</button></section>
 <section class="page"><div class="eyebrow">روزت مبارک، تکیه‌گاه من</div><div class="quote">هرچقدر هم بزرگ بشم،<br>باز هم <em>به داشتنِ تو افتخار می‌کنم</em> بابا.</div><p class="lead">امیدوارم همیشه سلامت باشی و دلت آروم.<br>دوستت دارم، بیشتر از چیزی که بتونم بنویسم.</p><div class="star">✦</div><div class="signature">با عشق، از طرف امیرعلی</div></section>
