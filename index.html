@@ -129,16 +129,81 @@ nav{color:#d6bd98}.counter{color:#c8aa7e}.eyebrow{color:#e1b36d;letter-spacing:1
 #progress{background:linear-gradient(90deg,#8e5425,#f3d59c);box-shadow:0 0 16px #d59b4f80}
 @keyframes glowPulse{0%,100%{box-shadow:0 0 25px #d6a04b12}50%{box-shadow:0 0 55px #d6a04b30}}
 @media(max-width:600px){.frame{height:43vh;width:min(82vw,365px)}.floating-label{background:#211a15ee}}
+</style><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style id="portfolio-theme">
+:root{--ink:#f2f0eb;--deep:#f2f0eb;--sage:#d8ff55;--sage2:#d8ff55;--cream:#08090d;--paper:#11131a;--clay:#d8ff55;--muted:#a4a5aa}
+html,body{background:#08090d!important;color:#f2f0eb!important}
+body{font-family:Manrope,Vazirmatn,Arial,sans-serif!important;background:radial-gradient(ellipse at 72% 40%,#20251a 0%,#101116 42%,#08090d 78%)!important}
+.ambient{z-index:-2;background:radial-gradient(ellipse at 75% 30%,#d8ff5510 0,transparent 35%),radial-gradient(ellipse at 12% 80%,#a7bdff0a 0,transparent 38%),linear-gradient(145deg,#08090d,#101219 55%,#08090d)!important}
+.ambient:before,.ambient:after{border-color:#d8ff5520!important;box-shadow:0 0 80px #d8ff5508}
+.glow{opacity:.18!important;filter:blur(95px)}.g1{background:#d8ff55!important}.g2{background:#7887ff!important}
+nav{color:#a7a8ae!important;border-bottom:1px solid #ffffff12;padding:22px 7vw!important;font:10px "DM Mono",Manrope,Vazirmatn,sans-serif;letter-spacing:.15em}
+.logo{color:#d8ff55!important;text-shadow:0 0 25px #d8ff5544}
+.counter{color:#85858d!important}
+.lang-toggle{border:1px solid #d8ff5555;border-radius:30px;background:#d8ff550c;color:#d8ff55;padding:10px 17px;font:10px "DM Mono",sans-serif;letter-spacing:.12em;cursor:pointer;transition:.35s}
+.lang-toggle:hover{background:#d8ff55;color:#08090d;box-shadow:0 0 25px #d8ff5530;transform:translateY(-2px)}
+.eyebrow{color:#d8ff55!important;font:10px "DM Mono",Vazirmatn,sans-serif;letter-spacing:.15em}
+.title,.quote{color:#f2f0eb!important;text-shadow:0 12px 45px #0009!important}
+.title span,.quote em{color:#d8ff55!important}
+.lead,.copy,.hint{color:#a6a7ad!important}
+.copy strong,.signature{color:#d8ff55!important}
+.orbit{border-color:#d8ff5528!important;box-shadow:0 0 90px #d8ff550b!important}
+.orbit:before,.orbit:after{border-color:#d8ff5522!important}
+.action{color:#08090d!important;background:linear-gradient(135deg,#e4ff8a,#d8ff55 55%,#b6df32)!important;border:1px solid #edffb4!important;border-radius:999px!important;padding:15px 42px!important;box-shadow:0 12px 38px #d8ff5520,inset 0 1px #fff!important;font-weight:800;transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s,filter .55s!important}
+.action:hover{transform:translateY(-4px) scale(1.035)!important;box-shadow:0 18px 45px #d8ff5535!important;filter:saturate(1.15)}
+.action:before{background:linear-gradient(110deg,transparent 25%,#ffffff99 48%,transparent 70%)!important}
+.frame{background:linear-gradient(145deg,#d8ff55,#414b24 55%,#f2f0eb)!important;border:1px solid #d8ff55!important;border-radius:210px 210px 26px 26px!important;box-shadow:0 30px 85px #000b,0 0 0 1px #d8ff5525,0 0 55px #d8ff5510!important}
+.frame:before{border-color:#ffffff55!important}
+.portrait{background:#15171d!important}.portrait img{filter:contrast(1.04) saturate(1.04)!important}
+.hint{color:#85858d!important}
+.floating-label{background:#11131aeF!important;border:1px solid #d8ff5555!important;color:#a4a5aa!important;box-shadow:0 18px 55px #0009,inset 0 1px #fff1!important}
+.floating-label b{color:#d8ff55!important}
+.spark,.star{color:#d8ff55!important;text-shadow:0 0 20px #d8ff5566!important}
+#scene3d .scene-orb.one,#scene3d .scene-orb.two{border-color:#d8ff5555!important;box-shadow:inset 0 0 35px #d8ff5510,0 0 45px #d8ff5512!important}
+.face{border-color:#d8ff5588!important;background:linear-gradient(135deg,#d8ff551c,#ffffff08)!important}
+#particles{opacity:.42!important}
+#particles{filter:hue-rotate(55deg) saturate(1.2)}
+#progress{background:linear-gradient(90deg,#d8ff55,#a7bdff)!important;box-shadow:0 0 16px #d8ff5566!important}
+@media(max-width:600px){nav{padding:18px 5vw!important}.lang-toggle{padding:9px 12px}.frame{box-shadow:0 25px 70px #000b,0 0 35px #d8ff5510!important}}
 </style></head><body><div class="ambient"><span class="glow g1"></span><span class="glow g2"></span><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div><canvas id="particles"></canvas><div id="scene3d" aria-hidden="true"><div class="scene-orb one"></div><div class="scene-orb two"></div><div class="cube-wrap"><div class="cube"><i class="face front"></i><i class="face back"></i><i class="face right"></i><i class="face left"></i><i class="face top"></i><i class="face bottom"></i></div></div><div class="floating-label">MY HERO<b>بابام ✦</b></div></div><div id="progress"></div>
-<nav><span class="logo">✦</span><span>برای بابام</span><span class="counter" id="counter">01 / 04</span></nav>
+<nav><span class="logo">✳</span><span id="nav-title">برای بابام</span><span class="counter" id="counter">01 / 04</span><button id="lang-toggle" class="lang-toggle" type="button" onclick="toggleLanguage()">EN / FA</button></nav>
 <main>
-<section class="page active"><div class="orbit"></div><div class="hero-content"><div class="eyebrow">یک صفحه، برای یک عمر محبت</div><h1 class="title">بابا،<span>روزت مبارک ❤️</span></h1><p class="lead">بعضی قهرمان‌ها شنل ندارن؛<br>فقط بودنشون، دنیا رو امن‌تر می‌کنه.</p><div class="star">✦</div><button class="action" onclick="go(1)">شروع کنیم</button></div></section>
-<section class="page"><div class="eyebrow">همیشه به بودنت افتخار می‌کنم</div><div class="frame"><div class="portrait"><img src="baba.jpg" alt="بابا"></div></div><div class="hint">قاب مخصوص قهرمان زندگی من</div><button class="action" onclick="go(2)">صفحه بعد</button></section>
-<section class="page"><div class="eyebrow">حرف‌هایی که شاید کم گفته باشم</div><h2 class="title" style="font-size:clamp(36px,7vw,72px)">بابا، <span>ممنونم.</span></h2><p class="copy">برای تمام زحمت‌هات، برای وقت‌هایی که حواست بهم بوده و برای آرامشی که فقط با بودنت بهم می‌دی، <strong>از ته دلم ممنونم.</strong><br>شاید همیشه به زبون نیارم، اما بودنت یکی از قشنگ‌ترین دلگرمی‌های زندگی منه.</p><button class="action" onclick="go(3)">یه حرف دیگه مونده…</button></section>
-<section class="page"><div class="eyebrow">روزت مبارک، تکیه‌گاه من</div><div class="quote">هرچقدر هم بزرگ بشم،<br>باز هم <em>به داشتنِ تو افتخار می‌کنم</em> بابا.</div><p class="lead">امیدوارم همیشه سلامت باشی و دلت آروم.<br>دوستت دارم، بیشتر از چیزی که بتونم بنویسم.</p><div class="star">✦</div><div class="signature">با عشق، از طرف امیرعلی</div></section>
+<section class="page active"><div class="orbit"></div><div class="hero-content"><div class="eyebrow" id="p1-eye">یک صفحه، برای یک عمر محبت</div><h1 class="title" id="p1-title">بابا،<span>روزت مبارک ❤️</span></h1><p class="lead" id="p1-lead">بعضی قهرمان‌ها شنل ندارن؛<br>فقط بودنشون، دنیا رو امن‌تر می‌کنه.</p><div class="star">✦</div><button class="action" onclick="go(1)">شروع کنیم</button></div></section>
+<section class="page"><div class="eyebrow" id="p2-eye">همیشه به بودنت افتخار می‌کنم</div><div class="frame"><div class="portrait"><img src="baba.jpg" alt="بابا"></div></div><div class="hint" id="p2-hint">قاب مخصوص قهرمان زندگی من</div><button class="action" onclick="go(2)">صفحه بعد</button></section>
+<section class="page"><div class="eyebrow" id="p3-eye">حرف‌هایی که شاید کم گفته باشم</div><h2 class="title" id="p3-title" style="font-size:clamp(36px,7vw,72px)">بابا، <span>ممنونم.</span></h2><p class="copy" id="p3-copy">برای تمام زحمت‌هات، برای وقت‌هایی که حواست بهم بوده و برای آرامشی که فقط با بودنت بهم می‌دی، <strong>از ته دلم ممنونم.</strong><br>شاید همیشه به زبون نیارم، اما بودنت یکی از قشنگ‌ترین دلگرمی‌های زندگی منه.</p><button class="action" id="p3-btn" onclick="go(3)">یه حرف دیگه مونده…</button></section>
+<section class="page"><div class="eyebrow" id="p4-eye">روزت مبارک، تکیه‌گاه من</div><div class="quote" id="p4-quote">هرچقدر هم بزرگ بشم،<br>باز هم <em>به داشتنِ تو افتخار می‌کنم</em> بابا.</div><p class="lead" id="p4-lead">امیدوارم همیشه سلامت باشی و دلت آروم.<br>دوستت دارم، بیشتر از چیزی که بتونم بنویسم.</p><div class="star">✦</div><div class="signature" id="p4-sign">با عشق، از طرف امیرعلی</div></section>
 </main>
 
-<script>let current=0;const pages=[...document.querySelectorAll('.page')];function go(n){current=(n+pages.length)%pages.length;pages.forEach((p,i)=>p.classList.toggle('active',i===current));document.getElementById('counter').textContent=String(current+1).padStart(2,'0')+' / 04';document.getElementById('progress').style.width=((current+1)/4*100)+'%'}document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(current+1);if(e.key==='ArrowRight')go(current-1)});let tx=0,ty=0;document.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;ty=e.changedTouches[0].screenY},{passive:true});document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].screenX-tx,dy=e.changedTouches[0].screenY-ty;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy))go(current+(dx<0?1:-1))},{passive:true});</script>
+<script>
+let current=0,language='fa';
+const copy={
+fa:{
+nav:'برای بابام',
+p1:['یک صفحه، برای یک عمر محبت','بابا،<span>روزت مبارک ❤️</span>','بعضی قهرمان‌ها شنل ندارن؛<br>فقط بودنشون، دنیا رو امن‌تر می‌کنه.','شروع کنیم'],
+p2:['همیشه به بودنت افتخار می‌کنم','قاب مخصوص قهرمان زندگی من','صفحه بعد'],
+p3:['حرف‌هایی که شاید کم گفته باشم','بابا، <span>ممنونم.</span>','برای تمام زحمت‌هات، برای وقت‌هایی که حواست بهم بوده و برای آرامشی که فقط با بودنت بهم می‌دی، <strong>از ته دلم ممنونم.</strong><br>شاید همیشه به زبون نیارم، اما بودنت یکی از قشنگ‌ترین دلگرمی‌های زندگی منه.','یه حرف دیگه مونده…'],
+p4:['روزت مبارک، تکیه‌گاه من','هرچقدر هم بزرگ بشم،<br>باز هم <em>به داشتنِ تو افتخار می‌کنم</em> بابا.','امیدوارم همیشه سلامت باشی و دلت آروم.<br>دوستت دارم، بیشتر از چیزی که بتونم بنویسم.','با عشق، از طرف امیرعلی'],
+start:'شروع کنیم'
+},
+en:{
+nav:'A NOTE FOR MY DAD',
+p1:['A SMALL TRIBUTE TO MY BIGGEST EXAMPLE','To the man<br>behind my <span>strength.</span>','You never needed a spotlight to make every room feel safer.<br>That quiet kind of greatness deserves its own day.','Open this little tribute'],
+p2:['THE ORIGINAL ROLE MODEL','Some lessons stay with you for life.','Keep going'],
+p3:['THINGS I DON’T SAY OFTEN','You made<br><span>the ordinary feel possible.</span>','I notice the early mornings, the patient answers, and all the ways you show up without asking for credit. Those things have shaped more of me than you probably know.','One last thing…'],
+p4:['HERE’S TO YOU, DAD','No matter how far life takes me,<br><em>your example comes along.</em>','I hope the year ahead brings you new places to see, good reasons to laugh, and plenty of days that are simply yours.','Made with love · Amirali']
+}
+};
+function setText(id,value){const el=document.getElementById(id);if(el)el.innerHTML=value}
+function applyLanguage(){
+const c=copy[language];document.documentElement.lang=language;document.documentElement.dir=language==='fa'?'rtl':'ltr';
+setText('nav-title',c.nav);setText('p1-eye',c.p1[0]);setText('p1-title',c.p1[1]);setText('p1-lead',c.p1[2]);setText('p2-eye',c.p2[0]);setText('p2-hint',c.p2[1]);setText('p3-eye',c.p3[0]);setText('p3-title',c.p3[1]);setText('p3-copy',c.p3[2]);setText('p3-btn',c.p3[3]);setText('p4-eye',c.p4[0]);setText('p4-quote',c.p4[1]);setText('p4-lead',c.p4[2]);setText('p4-sign',c.p4[3]);document.querySelector('.page .action').textContent=c.start;document.querySelectorAll('.page .action')[1].textContent=c.p2[2];document.getElementById('lang-toggle').textContent=language==='fa'?'ENGLISH':'فارسی';
+}
+function toggleLanguage(){language=language==='fa'?'en':'fa';applyLanguage()}
+const pages=[...document.querySelectorAll('.page')];
+function go(n){current=(n+pages.length)%pages.length;pages.forEach((p,i)=>p.classList.toggle('active',i===current));document.getElementById('counter').textContent=String(current+1).padStart(2,'0')+' / 04';document.getElementById('progress').style.width=((current+1)/4*100)+'%'}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(current+1);if(e.key==='ArrowRight')go(current-1)});
+let tx=0,ty=0;document.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;ty=e.changedTouches[0].screenY},{passive:true});document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].screenX-tx,dy=e.changedTouches[0].screenY-ty;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy))go(current+(dx<0?1:-1))},{passive:true});
+applyLanguage();
+</script>
 <script>
 (()=>{const canvas=document.getElementById('particles');if(!canvas)return;const ctx=canvas.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio||1,1.5),pts=[],raf;function resize(){w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);pts=Array.from({length:Math.min(42,Math.floor(w/10))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.8+.5,vx:(Math.random()-.5)*.22,vy:Math.random()*.28+.06,a:Math.random()*.4+.12}))}function draw(){ctx.clearRect(0,0,w,h);for(const p of pts){p.x+=p.vx;p.y-=p.vy;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}if(p.x<-5)p.x=w+5;if(p.x>w+5)p.x=-5;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(126,153,135,'+p.a+')';ctx.fill()}for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){let a=pts[i],b=pts[j],dx=a.x-b.x,dy=a.y-b.y,dist=Math.hypot(dx,dy);if(dist<105){ctx.strokeStyle='rgba(151,167,150,'+(.07*(1-dist/105))+')';ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}raf=requestAnimationFrame(draw)}resize();draw();addEventListener('resize',resize,{passive:true});document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(raf);else draw()});const frame=document.querySelector('.frame');if(frame){let box;frame.addEventListener('pointermove',e=>{box=frame.getBoundingClientRect();let x=(e.clientX-box.left)/box.width-.5,y=(e.clientY-box.top)/box.height-.5;frame.style.transform='perspective(900px) rotateY('+x*11+'deg) rotateX('+(-y*10)+'deg) translateY(-5px)'});frame.addEventListener('pointerleave',()=>frame.style.transform='')}const hero=document.querySelector('.hero-content');if(hero&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{let x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hero.style.transform='translate3d('+x*-12+'px,'+y*-9+'px,0)'},{passive:true})}})();
 </script></body></html>
